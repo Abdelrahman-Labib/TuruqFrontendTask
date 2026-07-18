@@ -1,0 +1,44 @@
+/* Products page styles */
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.count {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg-surface-2);
+  border: 1px solid var(--border);
+  padding: 5px 14px;
+  border-radius: 20px;
+}
+
+/* ── Responsive products grid ──────────────────── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+/* ── Error state ────────────────────────────────── */
+.errorBox {
+  background: var(--bg-surface);
+  border: 1px solid #c62828;
+  border-radius: var(--radius);
+  padding: 32px;
+  color: #ef9a9a;
+  text-align: center;
+}
+
+.errorBox h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ef9a9a;
+  margin-bottom: 8px;
+}
